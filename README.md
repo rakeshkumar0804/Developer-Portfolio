@@ -7,7 +7,7 @@
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4.3-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Vite](https://img.shields.io/badge/Vite-6.1-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Gemini API](https://img.shields.io/badge/AI_Engine-Gemini_2.5_Flash-8E75B2?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
-[![License](https://img.shields.io/badge/License-MIT-emerald?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/License-not_specified-lightgrey?style=for-the-badge)](#-license)
 
 <p align="center">
   <strong>Full-Stack Developer & AI Systems Builder</strong><br>
@@ -262,4 +262,4 @@ The project is pre-configured for zero-configuration deployment on **Vercel**:
 
 ## 📄 License
 
-This project is licensed under the [MIT License](LICENSE).
+No `LICENSE` file is currently included in this repository.
