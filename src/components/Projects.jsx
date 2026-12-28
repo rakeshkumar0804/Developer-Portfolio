@@ -386,6 +386,103 @@ function IncidentHubSchematic({ onReconstruct }) {
   );
 }
 
+// FIG.5: NBS Interactive Schematic
+function NbsSchematic() {
+  return (
+    <div className="border border-slate-800/90 rounded-lg p-6 bg-slate-950/40 backdrop-blur-sm shadow-xl flex flex-col justify-between h-full relative overflow-hidden group">
+      <div className="flex items-center justify-between pb-3 mb-4 border-b border-slate-800/70 text-xs font-mono">
+        <span className="text-slate-400 font-bold tracking-wider">
+          FIG.5 — SYSTEM ARCHITECTURE
+        </span>
+        <span className="flex items-center gap-1.5 text-cyan-400 font-semibold tracking-wider">
+          <span className="inline-block h-2 w-2 rounded-full bg-cyan-400 animate-pulse" />
+          LIVE IN BROWSER
+        </span>
+      </div>
+
+      <div className="relative py-3 flex flex-col gap-3">
+        <div className="grid grid-cols-2 gap-3 relative z-10">
+          <div className="border border-slate-700/70 bg-slate-900/60 rounded px-3 py-2">
+            <div className="flex items-center gap-1.5 text-[10px] text-cyan-400 font-mono font-bold">
+              <span className="h-1.5 w-1.5 rounded-full bg-cyan-400" />
+              SIMULATION CORE
+            </div>
+            <div className="text-xs font-sans font-medium text-slate-200 mt-1">Plain JS ES Modules</div>
+            <div className="text-[10px] font-mono text-slate-500 mt-0.5">Headless-Testable Rules</div>
+          </div>
+
+          <div className="border border-slate-700/70 bg-slate-900/60 rounded px-3 py-2">
+            <div className="flex items-center gap-1.5 text-[10px] text-amber-400 font-mono font-bold">
+              <span className="h-1.5 w-1.5 rounded-full bg-amber-400" />
+              ENEMY AI
+            </div>
+            <div className="text-xs font-sans font-medium text-slate-200 mt-1">Vision + Hearing</div>
+            <div className="text-[10px] font-mono text-slate-500 mt-0.5">Footsteps · Gunshots · Cover</div>
+          </div>
+        </div>
+
+        <div className="flex items-center justify-around text-[9px] font-mono text-cyan-400/80 px-2 py-0.5">
+          <span>↕ WORLD TRUTH</span>
+          <span>↕ 1/120s SIM STEP</span>
+          <span>↕ VIEWMODEL OVERLAY</span>
+        </div>
+
+        <div className="grid grid-cols-2 gap-3 relative z-10">
+          <div className="border border-slate-700/70 bg-slate-900/60 rounded px-3 py-2">
+            <div className="flex items-center gap-1.5 text-[10px] text-purple-400 font-mono font-bold">
+              <span className="h-1.5 w-1.5 rounded-full bg-purple-400" />
+              THREE.JS RENDERER
+            </div>
+            <div className="text-xs font-sans font-medium text-slate-200 mt-1">WebGL 2</div>
+            <div className="text-[10px] font-mono text-slate-500 mt-0.5">No Framework · No Bundler</div>
+          </div>
+
+          <div className="border border-slate-700/70 bg-slate-900/60 rounded px-3 py-2">
+            <div className="flex items-center gap-1.5 text-[10px] text-emerald-400 font-mono font-bold">
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+              WEB AUDIO API
+            </div>
+            <div className="text-xs font-sans font-medium text-slate-200 mt-1">Synthesized Sound</div>
+            <div className="text-[10px] font-mono text-slate-500 mt-0.5">Zero Audio Downloads</div>
+          </div>
+        </div>
+
+        <div className="border border-slate-700/70 bg-slate-900/60 rounded px-3 py-2">
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-1.5 text-[10px] text-slate-300 font-mono font-bold">
+              <span className="h-1.5 w-1.5 rounded-full bg-cyan-400" />
+              NODE TEST RUNNER
+            </div>
+            <span className="text-[9px] font-mono text-emerald-400 font-bold">397 TESTS PASSING</span>
+          </div>
+          <div className="text-[10px] font-mono text-slate-500 mt-0.5">
+            Combat, navigation, progression and campaign checks run without a WebGL context
+          </div>
+        </div>
+      </div>
+
+      <div className="pt-3.5 mt-2 border-t border-slate-800/70 flex items-center justify-between text-[10px] font-mono text-slate-400">
+        <a
+          href="https://rakeshkumar0804.github.io/NBS/"
+          target="_blank"
+          rel="noreferrer"
+          className="flex items-center gap-1 text-cyan-400 hover:text-cyan-300 font-bold transition-colors"
+        >
+          PLAY IN BROWSER →
+        </a>
+        <a
+          href="https://rakeshkumar0804.github.io/NBS/site/"
+          target="_blank"
+          rel="noreferrer"
+          className="text-slate-500 hover:text-slate-300 transition-colors"
+        >
+          GAME WEBSITE →
+        </a>
+      </div>
+    </div>
+  );
+}
+
 export default function Projects() {
   const [reconstructProjectId, setReconstructProjectId] = useState(null);
 
@@ -752,7 +849,7 @@ export default function Projects() {
           whileInView="visible"
           viewport={{ once: true, margin: '-40px' }}
           variants={fadeInUp}
-          className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center max-w-7xl mx-auto mb-20 scroll-mt-28"
+          className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center max-w-7xl mx-auto mb-32 scroll-mt-28"
         >
           {/* Left Column: FIG.4 Schematic */}
           <div className="lg:col-span-6 order-2 lg:order-1">
@@ -852,6 +949,112 @@ export default function Projects() {
                 <span>Source Code</span>
               </a>
             </div>
+          </div>
+        </motion.div>
+
+        {/* ================= SLIDE 5: NBS (SYS-05) ================= */}
+        <motion.div
+          id="project-nbs"
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: '-40px' }}
+          variants={fadeInUp}
+          className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center max-w-7xl mx-auto mb-20 scroll-mt-28"
+        >
+          {/* Left Column: System Specification */}
+          <div className="lg:col-span-6 flex flex-col justify-between">
+            <div>
+              <div className="text-slate-400 font-mono text-xs tracking-wider mb-2">
+                SYS-05
+              </div>
+
+              <h3 className="text-3xl font-bold tracking-tight text-slate-100 font-sans">
+                NBS: Nine Blocks Silent — Browser Tactical FPS
+              </h3>
+              <p className="text-xs font-mono tracking-widest text-slate-400 uppercase mt-1 mb-4">
+                SINGLE-PLAYER TACTICAL FPS · NO DOWNLOAD · NO SIGN-UP
+              </p>
+
+              <p className="text-slate-300 text-sm leading-relaxed mb-6 max-w-xl font-sans">
+                A tactical FPS that runs entirely in the browser: five battlegrounds plus the Green Hollow duel arena, a four-chapter story campaign, endless modes, and a 1v1 Duel against an elite AI. Built with plain JavaScript ES modules and Three.js — no framework, no bundler, no build step — with every sound synthesized at runtime through the Web Audio API.
+              </p>
+
+              {/* 3-Column Metrics */}
+              <div className="grid grid-cols-3 gap-3 mb-6">
+                <div className="border border-slate-800/80 bg-slate-950/40 p-3 rounded-lg text-center flex flex-col justify-center">
+                  <div className="text-xl font-bold text-cyan-400 font-mono">397</div>
+                  <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mt-0.5">
+                    AUTOMATED TESTS PASSING
+                  </div>
+                </div>
+                <div className="border border-slate-800/80 bg-slate-950/40 p-3 rounded-lg text-center flex flex-col justify-center">
+                  <div className="text-xl font-bold text-cyan-400 font-mono">5 + 1</div>
+                  <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mt-0.5">
+                    BATTLEGROUNDS + DUEL ARENA
+                  </div>
+                </div>
+                <div className="border border-slate-800/80 bg-slate-950/40 p-3 rounded-lg text-center flex flex-col justify-center">
+                  <div className="text-sm sm:text-base font-bold text-cyan-400 font-mono">ZERO BUILD</div>
+                  <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mt-0.5">
+                    NO FRAMEWORK · NO BUNDLER
+                  </div>
+                </div>
+              </div>
+
+              {/* Bullets */}
+              <div className="space-y-2.5 text-xs text-slate-300 font-mono mb-6">
+                <div className="flex items-start gap-2">
+                  <span className="text-cyan-400">▪</span>
+                  <span>Gameplay simulation separated from rendering, so navigation, combat, objectives and progression are tested headlessly under Node — 397 passing tests.</span>
+                </div>
+                <div className="flex items-start gap-2">
+                  <span className="text-cyan-400">▪</span>
+                  <span>Weapon viewmodel renders in its own overlay scene after a depth clear, so the gun physically cannot clip into walls; ADS zoom applies to the world camera only.</span>
+                </div>
+                <div className="flex items-start gap-2">
+                  <span className="text-cyan-400">▪</span>
+                  <span>Enemy AI with vision, gunshot and footstep hearing, cover behaviour and radio alerts; one map dataset drives rendering, collision, navigation and line-of-sight.</span>
+                </div>
+              </div>
+
+              {/* Tech Badges */}
+              <div className="flex flex-wrap gap-1.5 mb-6">
+                {['JavaScript ES Modules', 'Three.js', 'WebGL 2', 'Web Audio API', 'Node Test Runner', 'GitHub Pages'].map((t) => (
+                  <span
+                    key={t}
+                    className="border border-slate-700/60 bg-transparent text-slate-400 text-xs px-2.5 py-1 rounded-md font-mono"
+                  >
+                    {t}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            <div className="pt-4 flex items-center gap-3">
+              <a
+                href="https://rakeshkumar0804.github.io/NBS/"
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-1.5 px-4 py-2 rounded-lg border border-[#22d3ee]/40 bg-[#22d3ee]/10 hover:bg-[#22d3ee] text-[#22d3ee] hover:text-[#050811] transition-all text-xs font-bold shadow-[0_0_12px_rgba(34,211,238,0.15)]"
+              >
+                <span>Play the Game</span>
+                <FiExternalLink className="text-xs" />
+              </a>
+              <a
+                href="https://github.com/rakeshkumar0804/NBS"
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-1.5 px-4 py-2 rounded-lg border border-slate-700 bg-transparent text-slate-300 hover:text-white hover:border-cyan-500/40 transition-all text-xs font-semibold"
+              >
+                <FiGithub className="text-xs text-cyan-400" />
+                <span>Source Code</span>
+              </a>
+            </div>
+          </div>
+
+          {/* Right Column: FIG.5 Schematic */}
+          <div className="lg:col-span-6">
+            <NbsSchematic />
           </div>
         </motion.div>
       </div>

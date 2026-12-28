@@ -46,7 +46,7 @@ export const skillsData = [
   {
     category: '03_frontend.tsx',
     label: 'Frontend',
-    skills: ['React.js', 'Next.js', 'D3.js', 'Tailwind CSS', 'HTML5', 'CSS3'],
+    skills: ['React.js', 'Next.js', 'D3.js', 'Tailwind CSS', 'Three.js', 'WebGL', 'HTML5', 'CSS3'],
   },
   {
     category: '04_databases_orm.sql',
@@ -61,7 +61,7 @@ export const skillsData = [
   {
     category: '06_systems.wasm',
     label: 'Systems',
-    skills: ['Yjs (CRDT)', 'WebAssembly', 'Web Workers'],
+    skills: ['Yjs (CRDT)', 'WebAssembly', 'Web Workers', 'Game Simulation', 'Web Audio API'],
   },
   {
     category: '07_tools_testing_deployment.sh',
@@ -114,6 +114,17 @@ export const primarySystems = [
     stack: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Redis', 'WebSocket', 'OAuth'],
     githubUrl: 'https://github.com/rakeshkumar0804/incidenthub-ai',
     liveUrl: 'https://incidenthub-ai-web.vercel.app',
+  },
+  {
+    sysId: 'SYS-05',
+    id: 'nbs',
+    title: 'NBS: Nine Blocks Silent — Browser Tactical FPS',
+    tagline: 'Single-Player Tactical FPS Running Entirely in the Browser',
+    highlights:
+      'Five battlegrounds plus the Green Hollow duel arena, a four-chapter story campaign, endless modes and a 1v1 Duel against an elite AI. Plain JavaScript ES modules with Three.js/WebGL 2 — no framework, no bundler, no build step — backed by 397 passing automated tests.',
+    stack: ['JavaScript ES Modules', 'Three.js', 'WebGL 2', 'Web Audio API', 'Node Test Runner', 'GitHub Pages'],
+    githubUrl: 'https://github.com/rakeshkumar0804/NBS',
+    liveUrl: 'https://rakeshkumar0804.github.io/NBS/',
   },
 ];
 

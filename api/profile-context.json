@@ -28,7 +28,7 @@
   },
   "engineeringPhilosophy": {
     "approach": "Rakesh builds systems that prove they work rather than relying on guesses or unverified claims. His engineering focuses on correctness, empirical benchmarking, and deterministic architecture.",
-    "signatureProjects": "TRACE (achieving 89.5% accuracy via adversarial critique loop), CHRONOS (finding 46-session schedule in 46 nodes with 0 backtracks), and SyncPad (conflict-free CRDT synchronization and sandboxed WASM execution)."
+    "signatureProjects": "TRACE (achieving 89.5% accuracy via adversarial critique loop), CHRONOS (finding 46-session schedule in 46 nodes with 0 backtracks), and SyncPad (conflict-free CRDT synchronization and sandboxed WASM execution), and NBS: Nine Blocks Silent (browser tactical FPS with 397 passing automated tests)."
   },
   "internship": {
     "company": "Codetech IT Solutions",
@@ -43,10 +43,10 @@
   "skills": {
     "languages": ["JavaScript (ES6+)", "TypeScript", "Python", "C++", "SQL"],
     "backend": ["Node.js", "Express.js", "FastAPI", "REST APIs", "WebSockets", "JWT", "RBAC"],
-    "frontend": ["React.js", "Next.js", "D3.js", "Tailwind CSS", "HTML5", "CSS3"],
+    "frontend": ["React.js", "Next.js", "D3.js", "Tailwind CSS", "Three.js", "WebGL", "HTML5", "CSS3"],
     "databases": ["PostgreSQL", "MongoDB", "MySQL", "Redis", "pgvector", "Prisma", "SQLAlchemy"],
     "aiLlm": ["Gemini API", "Vector Embeddings", "LLM Evaluation"],
-    "systems": ["Yjs (CRDT)", "WebAssembly", "Web Workers"],
+    "systems": ["Yjs (CRDT)", "WebAssembly", "Web Workers", "Game Simulation", "Web Audio API"],
     "toolsAndDevops": ["Git", "GitHub", "Docker", "Postman", "Vitest", "Pytest", "Supertest", "Vercel", "Render"]
   },
   "primaryProjects": [
@@ -133,6 +133,27 @@
       "motivation": "Built to automate production incident triage and postmortem generation with rock-solid architectural reliability, 236/236 unit tests, and real OAuth integrations.",
       "liveUrl": "https://incidenthub-ai-web.vercel.app",
       "githubUrl": "https://github.com/rakeshkumar0804/incidenthub-ai"
+    },
+    {
+      "id": "SYS-05",
+      "name": "NBS",
+      "expandedName": "NBS: Nine Blocks Silent — Browser Tactical FPS",
+      "tagline": "Single-Player Tactical FPS Running Entirely in the Browser",
+      "category": "Browser Game · Three.js / WebGL 2 · Headless-Tested Simulation",
+      "techStack": ["JavaScript ES Modules", "Three.js", "WebGL 2", "Web Audio API", "Node Test Runner", "GitHub Pages"],
+      "verifiedMetrics": {
+        "testCoverage": "397 passing automated tests plus a source check",
+        "scope": "Five battlegrounds plus the Green Hollow duel arena, four-chapter story campaign, endless modes and 1v1 Duel vs AI",
+        "architecture": "Gameplay simulation separated from rendering; no framework, no bundler, no build step; all audio synthesized at runtime"
+      },
+      "highlights": [
+        "Built a single-player tactical FPS that runs entirely in the browser with no download and no sign-up, using plain JavaScript ES modules and Three.js/WebGL 2.",
+        "Separated the gameplay simulation from rendering so navigation, combat, objectives and progression run headlessly under Node, backed by 397 passing automated tests."
+      ],
+      "description": "A single-player tactical FPS in the browser: five battlegrounds plus the Green Hollow duel arena, a four-chapter story campaign, endless modes and a 1v1 Duel against an elite AI, with enemy vision/hearing AI and synthesized Web Audio sound.",
+      "motivation": "Built to prove a complete FPS — simulation, AI, rendering and audio — can ship as plain browser JavaScript with test coverage, without a framework or build step.",
+      "liveUrl": "https://rakeshkumar0804.github.io/NBS/",
+      "githubUrl": "https://github.com/rakeshkumar0804/NBS"
     }
   ],
   "certifications": [

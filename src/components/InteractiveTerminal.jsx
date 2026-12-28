@@ -7,7 +7,7 @@ const QUICK_COMMANDS = [
   { cmd: 'whoami', label: 'whoami', desc: 'Identity & Bio' },
   { cmd: 'skills --list', label: 'skills --list', desc: 'Technical Stack' },
   { cmd: 'experience --show', label: 'experience --show', desc: 'Internship & History' },
-  { cmd: 'projects --list', label: 'projects --list', desc: '4 Core Systems' },
+  { cmd: 'projects --list', label: 'projects --list', desc: '5 Core Systems' },
   { cmd: 'contact', label: 'contact', desc: 'Comms & Socials' },
   { cmd: 'help', label: 'help', desc: 'Command Manual' },
   { cmd: 'clear', label: 'clear', desc: 'Reset Screen' },
@@ -27,6 +27,7 @@ const ROTATING_PLACEHOLDERS = [
   "Try: what's your tech stack?",
   "Try: tell me about your internship",
   "Try: tell me about SyncPad",
+  "Try: tell me about NBS",
   "Try: 'projects --list' or 'help'",
 ];
 
@@ -73,7 +74,9 @@ ${profileContext.internship.highlights.map((highlight) => `  ▪ ${highlight}`).
 [SYS-03] SyncPad — Real-Time Collaborative Code Editor
          Conflict-free convergence via Yjs CRDTs + in-browser sandboxed Pyodide WASM runtime.
 [SYS-04] IncidentHub AI — Root-Cause Intelligence
-         Multi-tenant SRE platform with 4 OAuth flows & 236/236 passing unit tests.`,
+         Multi-tenant SRE platform with 4 OAuth flows & 236/236 passing unit tests.
+[SYS-05] NBS: Nine Blocks Silent — Browser Tactical FPS
+         Five battlegrounds + Green Hollow duel arena, four-chapter story, 397 passing tests. Play: rakeshkumar0804.github.io/NBS`,
 
   projects: `[SYS-01] TRACE — Telemetry Root-Cause Autonomous Critique Engine
          89.5% accuracy vs 73.7% naive baseline across 19 synthetic incidents with hidden root causes.
@@ -82,7 +85,9 @@ ${profileContext.internship.highlights.map((highlight) => `  ▪ ${highlight}`).
 [SYS-03] SyncPad — Real-Time Collaborative Code Editor
          Conflict-free convergence via Yjs CRDTs + in-browser sandboxed Pyodide WASM runtime.
 [SYS-04] IncidentHub AI — Root-Cause Intelligence
-         Multi-tenant SRE platform with 4 OAuth flows & 236/236 passing unit tests.`,
+         Multi-tenant SRE platform with 4 OAuth flows & 236/236 passing unit tests.
+[SYS-05] NBS: Nine Blocks Silent — Browser Tactical FPS
+         Five battlegrounds + Green Hollow duel arena, four-chapter story, 397 passing tests. Play: rakeshkumar0804.github.io/NBS`,
 
   contact: `EMAIL    : ${profileContext.profile.email}
 GITHUB   : ${profileContext.profile.github}
@@ -93,7 +98,7 @@ LOCATION : ${profileContext.profile.location}`,
   whoami            Print engineer overview & background
   skills --list     Display full technical capabilities & stack
   experience --show View software development internship details
-  projects --list   Inspect 4 flagship systems & verified metrics
+  projects --list   Inspect 5 flagship systems & verified metrics
   contact           Open communication channels
   clear             Purge terminal session history
   <query>           Type any natural-language question for grounded AI evaluation`,
@@ -112,6 +117,9 @@ function getLocalGroundedFallback(query) {
   }
   if (q.includes('incidenthub') || q.includes('sre') || q.includes('triage') || q.includes('oauth')) {
     return `IncidentHub AI is a multi-tenant SRE incident platform featuring real OAuth 2.0 (GitHub, Sentry, Slack, Jira), Redis Redlock concurrency control, WebSocket triage rooms, and a 236/236 passing test suite. Stack: React, TypeScript, Node.js, PostgreSQL, Redis.`;
+  }
+  if (q.includes('nbs') || q.includes('nine blocks') || q.includes('fps') || q.includes('game')) {
+    return `NBS: Nine Blocks Silent (SYS-05) is Rakesh's browser tactical FPS — five battlegrounds plus the Green Hollow duel arena, a four-chapter story campaign, endless modes and a 1v1 Duel against an elite AI. Plain JavaScript ES modules with Three.js/WebGL 2, no framework or build step, all audio synthesized via the Web Audio API, and 397 passing automated tests. Play it at rakeshkumar0804.github.io/NBS`;
   }
   if (q.includes('intern') || q.includes('codetech') || q.includes('work') || q.includes('company')) {
     return `Rakesh completed a Software Development Internship at Codetech IT Solutions (Jan–Apr 2026), where he built a role-aware employee management system that replaced spreadsheet-based tracking and supported employee, manager, and admin workflows, securing CRUD REST APIs with JWT authentication, RBAC middleware, and request validation.`;

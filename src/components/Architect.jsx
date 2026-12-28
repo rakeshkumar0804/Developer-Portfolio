@@ -236,7 +236,7 @@ export default function Architect() {
                 {/* Expanded Bio (Clean 2-Paragraph Layout for Reduced Density) */}
                 <div className="border-t border-slate-800/80 pt-6 mt-6 text-xs md:text-sm font-mono text-slate-300 leading-relaxed space-y-3">
                   <p>
-                    Full-Stack Developer and B.Tech CSE graduate based in Gurugram, India, specializing in production backend architectures, deterministic AI reasoning, and real-time synchronization. Shipped complex full-stack systems end-to-end: telemetry root-cause autonomous critique (TRACE), heuristic scheduling (CHRONOS), collaborative WASM studios (SyncPad), and multi-tenant SRE platforms (IncidentHub AI).
+                    Full-Stack Developer and B.Tech CSE graduate based in Gurugram, India, specializing in production backend architectures, deterministic AI reasoning, and real-time synchronization. Shipped complex full-stack systems end-to-end: telemetry root-cause autonomous critique (TRACE), heuristic scheduling (CHRONOS), collaborative WASM studios (SyncPad), multi-tenant SRE platforms (IncidentHub AI), and a browser tactical FPS (NBS: Nine Blocks Silent).
                   </p>
                   <p className="text-slate-400">
                     Deep foundation in data structures, RESTful APIs, RBAC security, database modeling, and frontend performance optimization.
@@ -314,6 +314,10 @@ export default function Architect() {
                   <div className="flex items-start gap-2">
                     <span className="text-amber-400">▪</span>
                     <span>IncidentHub AI: Built multi-tenant incident intelligence platform with Redis locks and 236/236 passing test suite.</span>
+                  </div>
+                  <div className="flex items-start gap-2">
+                    <span className="text-amber-400">▪</span>
+                    <span>NBS: Nine Blocks Silent: Shipped a browser tactical FPS in plain JavaScript + Three.js/WebGL 2 — five battlegrounds, four-chapter story, 1v1 Duel vs AI, 397 passing tests.</span>
                   </div>
                 </div>
               </div>

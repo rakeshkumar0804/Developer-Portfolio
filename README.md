@@ -40,6 +40,7 @@ Rather than presenting static resume bullet points, this platform functions as a
 │ SYS-02        │ CHRONOS           │ Constraint Backtracking    │ 46 nodes, 0 backtracks with MRV/LCV             │
 │ SYS-03        │ SyncPad           │ Yjs CRDT + Pyodide WASM    │ Conflict-free convergence via Yjs CRDT          │
 │ SYS-04        │ IncidentHub AI    │ SRE Concurrency & OAuth    │ 236/236 passing unit/integration tests          │
+│ SYS-05        │ NBS               │ Three.js / WebGL 2 FPS     │ 397 passing automated tests                     │
 └───────────────┴───────────────────┴────────────────────────────┴─────────────────────────────────────────────────┘
 ```
 
@@ -78,6 +79,18 @@ Rather than presenting static resume bullet points, this platform functions as a
   - Real OAuth 2.0 integrations with automated webhook ingestion pipelines.
   - Distributed concurrency lock control with Redis Redlock to eliminate triage race conditions.
   - Real-time incident war rooms powered by WebSockets.
+
+### 5. [SYS-05] NBS: Nine Blocks Silent — Browser Tactical FPS
+* **Purpose**: Single-player tactical FPS that runs entirely in the browser — no download, no sign-up — with five battlegrounds plus the Green Hollow duel arena, a four-chapter story campaign, endless modes, and a 1v1 Duel against an elite AI.
+* **Empirical Benchmark**: **397 passing automated tests** plus a source check; the gameplay simulation runs headlessly under Node without a WebGL context.
+* **Stack**: Plain JavaScript ES modules (no framework, no bundler, no build step), Three.js / WebGL 2, Web Audio API, GitHub Pages.
+* **Key Components**:
+  - Gameplay simulation separated from rendering, so navigation, combat, objectives and progression are testable without a browser; one map dataset drives rendering, collision, navigation and line-of-sight.
+  - Weapon viewmodel rendered in its own overlay scene after a depth clear, so the gun cannot clip into walls; ADS zoom applies to the world camera only.
+  - Enemy AI with vision, gunshot and footstep hearing and cover behaviour; all weapon sounds, music and positional audio synthesized at runtime — no audio files downloaded.
+* **Play**: [rakeshkumar0804.github.io/NBS](https://rakeshkumar0804.github.io/NBS/) · **Website**: [rakeshkumar0804.github.io/NBS/site](https://rakeshkumar0804.github.io/NBS/site/) · **Repository**: [github.com/rakeshkumar0804/NBS](https://github.com/rakeshkumar0804/NBS)
+
+[![NBS — District 09 combat](https://raw.githubusercontent.com/rakeshkumar0804/NBS/main/docs/screenshots/combat.svg)](https://rakeshkumar0804.github.io/NBS/)
 
 ---
 
@@ -146,10 +159,10 @@ The portfolio embeds an interactive terminal (`rakesh@core:~$`) directly connect
 | :--- | :--- | :--- |
 | **Languages** | `JavaScript (ES6+)`, `TypeScript`, `Python` | `C++`, `SQL` |
 | **Backend & APIs** | `Node.js`, `Express.js`, `FastAPI`, `REST APIs` | `WebSockets`, `JWT`, `RBAC` |
-| **Frontend** | `React.js`, `Next.js`, `D3.js`, `Tailwind CSS` | `HTML5`, `CSS3` |
+| **Frontend** | `React.js`, `Next.js`, `D3.js`, `Tailwind CSS` | `Three.js`, `WebGL`, `HTML5`, `CSS3` |
 | **Databases & ORM** | `PostgreSQL`, `MongoDB`, `MySQL`, `Redis` | `pgvector`, `Prisma`, `SQLAlchemy` |
 | **AI / LLM** | `Gemini API`, `Vector Embeddings`, `LLM Evaluation` | — |
-| **Systems** | `Yjs (CRDT)`, `WebAssembly`, `Web Workers` | — |
+| **Systems** | `Yjs (CRDT)`, `WebAssembly`, `Web Workers` | `Game Simulation`, `Web Audio API` |
 | **Tools, Testing & Deployment** | `Git`, `GitHub`, `Docker`, `Postman` | `Vitest`, `Pytest`, `Supertest`, `Vercel`, `Render` |
 
 ---
