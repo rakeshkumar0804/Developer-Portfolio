@@ -176,7 +176,8 @@ Developer-Portfolio/
 │   └── profile-context.json   # Ground truth profile data for AI evaluation
 ├── public/
 │   ├── Rakesh_Kumar_Resume.pdf# Production downloadable resume
-│   └── favicon.svg            # Cybernetic terminal favicon
+│   ├── resume.pdf             # Resume copy
+│   └── certificates/          # Certificate PDFs
 ├── src/
 │   ├── components/
 │   │   ├── About.jsx          # Bio & quick-facts overview
@@ -189,12 +190,11 @@ Developer-Portfolio/
 │   │   ├── Navbar.jsx         # Sticky header with focal-line scroll-spy indicator
 │   │   ├── OpenSource.jsx     # 6-card GitHub open-source signal grid
 │   │   ├── Principles.jsx     # Engineering tenets (Hypothesis Testing, Determinism, Correctness)
-│   │   ├── Projects.jsx       # 4 Deep-dive flagship systems with live architecture schematics
+│   │   ├── Projects.jsx       # 5 Deep-dive flagship systems with live architecture schematics
 │   │   └── SystemBootloader.jsx# Session-persistent startup sequence
 │   ├── data/
 │   │   ├── portfolioData.js   # Portfolio content constants & system specifications
 │   │   └── profile-context.json # Client-side ground-truth profile mirror
-│   ├── App.jsx                # Application root container
 │   ├── main.jsx               # Entrypoint, Lenis smooth scroll initialization & routing
 │   └── styles.css             # Tailwind CSS v4 imports, custom scrollbar & Lenis styling
 ├── index.html                 # Semantic HTML5 template, Open Graph, Twitter & JSON-LD metadata
