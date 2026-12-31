@@ -10,7 +10,7 @@
     "test": "node --test test/smoke.test.mjs test/email-handler.test.mjs test/portfolio-data.test.mjs test/profile-context.test.mjs"
   },
   "dependencies": {
-    "@emailjs/browser": "^4.4.1",
+    "@emailjs/browser": "^5.0.3",
     "@react-three/drei": "^10.7.8",
     "@react-three/fiber": "^9.7.0",
     "framer-motion": "^12.0.6",
