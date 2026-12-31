@@ -15,7 +15,7 @@ The contact/ask features need the keys documented in `.env.example`. The site it
 ## Before opening a pull request
 
 ```bash
-npm test        # smoke tests + email handler unit tests
+npm test        # smoke, email handler and portfolio data tests
 npm run build   # production build must succeed
 ```
 
