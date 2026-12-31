@@ -518,6 +518,7 @@ export default function InteractiveTerminal() {
           <input
             ref={inputRef}
             type="text"
+            aria-label="Ask the portfolio assistant a question"
             value={input}
             onChange={(e) => setInput(e.target.value)}
             onKeyDown={handleKeyDown}
@@ -539,6 +540,7 @@ export default function InteractiveTerminal() {
             disabled={!input.trim() || isProcessing}
             className="p-1.5 rounded text-slate-400 hover:text-cyan-300 hover:bg-slate-800/60 disabled:opacity-30 disabled:hover:bg-transparent transition-colors cursor-pointer shrink-0"
             title="Execute (Enter)"
+            aria-label="Execute command"
           >
             <FiCornerDownLeft className="text-sm" />
           </button>
